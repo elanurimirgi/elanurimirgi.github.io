@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<title>İletişim | Elanur İmirgi</title>
+<meta name="description" content="Elanur İmirgi ile iletişim: e-posta, LinkedIn, GitHub ve mesaj formu.">
+</head>
+<body>
+<header class="ust"><div class="kap">
+  <a class="logo" href="index.html">Elanur İmirgi</a>
+  <nav class="menu" aria-label="Ana menü">
+    <a href="index.html">Ana Sayfa</a>
+    <a href="index.html#deneyim">Deneyim</a><a href="index.html#projeler">Projeler</a><a href="index.html#yetkinlikler">Yetkinlikler</a>
+    <a href="iletisim.html" aria-current="page">İletişim</a>
+  </nav>
+</div></header>
+
+<main class="sayfa"><div class="kap">
+  <div>
+    <h1 style="font-size:clamp(2.6rem,6vw,3.8rem);margin-bottom:20px">İletişim</h1>
+    <p class="lead">Bana mesaj bırakabilir ya da aşağıdaki adreslerden ulaşabilirsiniz.</p>
+    <div class="bilgi">
+      <a href="mailto:elanurimirgi@gmail.com"><small>E-posta</small>elanurimirgi@gmail.com</a>
+      <a href="https://linkedin.com/in/elanur-imirgi" target="_blank" rel="noopener"><small>LinkedIn</small>linkedin.com/in/elanur-imirgi</a>
+      <a href="https://github.com/elanurimirgi" target="_blank" rel="noopener"><small>GitHub</small>github.com/elanurimirgi</a>
+    </div>
+    <p class="not">Özgeçmişimi (CV) talep etmek isterseniz yandaki formdan bana mesaj gönderebilir ya da doğrudan e-posta adresime yazabilirsiniz.</p>
+  </div>
+
+  <form id="iletisim-formu" action="https://formsubmit.co/elanurimirgi@gmail.com" method="POST" enctype="multipart/form-data" target="gonder-cerceve">
+    <input type="hidden" name="_subject" value="Web sitenden yeni mesaj">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="table">
+    <input class="gizli" type="text" name="_honey" tabindex="-1" autocomplete="off">
+    <div class="cift">
+      <label>Ad<input name="Ad" required autocomplete="given-name"></label>
+      <label>Soyad<input name="Soyad" required autocomplete="family-name"></label>
+    </div>
+    <label>E-posta adresiniz<input type="email" name="email" required autocomplete="email" placeholder="Size ulaşabileceğim aktif adres"></label>
+    <label>Mesajınız<textarea name="Mesaj" required></textarea></label>
+    <label>Dosya ekle (isteğe bağlı: PDF, Word, JPEG, PNG · en fazla 10 MB)<input type="file" name="attachment" id="dosya" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png"></label>
+    <button class="btn" type="submit" id="gonder-btn">Gönder</button>
+    <div class="durum" id="durum" role="status" aria-live="polite"></div>
+  </form>
+  <iframe name="gonder-cerceve" id="gonder-cerceve" title="Form gönderimi" class="gizli"></iframe>
+</div></main>
+
+<footer><div class="kap"><span>© <span id="yil">2026</span> Elanur İmirgi</span><span><a href="index.html">Ana Sayfa</a></span></div></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<title>Elanur İmirgi | Bilgisayar Mühendisi</title>
+<meta name="description" content="Elanur İmirgi: Bilgisayar Mühendisliği yeni mezunu. İş analizi, proje ve ürün yönetimi ile veri analitiği alanlarında deneyim ve projeler.">
+</head>
+<body>
+<header class="ust"><div class="kap">
+  <a class="logo" href="index.html">Elanur İmirgi</a>
+  <nav class="menu" aria-label="Ana menü">
+    <a href="index.html" aria-current="page">Ana Sayfa</a>
+    <a href="#deneyim">Deneyim</a><a href="#projeler">Projeler</a><a href="#yetkinlikler">Yetkinlikler</a>
+    <a href="iletisim.html">İletişim</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="giris"><div class="kap">
+  <div>
+    <h1>Elanur İmirgi</h1>
+    <p class="unvan">Bilgisayar Mühendisi</p>
+    <p class="lead">Ondokuz Mayıs Üniversitesi Bilgisayar Mühendisliği bölümünden Ekim 2026’da mezun oldum. Teknik bilgiyi iş ihtiyaçlarıyla buluşturan analiz ve gözlem metotlarını merkeze alarak; <strong>iş analizi, iş geliştirme, iş zekâsı, proje ve ürün yönetimi, Scrum Master, ERP/SAP danışmanlığı, veri analitiği, veri mühendisliği, veritabanı mühendisliği ve veri bilimi alanları</strong> başta olmak üzere bu disiplinlerde kendimi geliştirmeye devam ediyorum. Şu anda Inspira7 bünyesinde gönüllü Ürün Geliştirme Uzmanı olarak görev alırken, <strong>aktif olarak tam zamanlı, yarı zamanlı veya uzun dönem staj sonrası kadroya geçip çalışabileceğim iş fırsatları arıyorum.</strong></p>
+    <p class="lead">Staj deneyimlerime, gönüllü çalışmalarıma, projelerime ve özgeçmişimdeki tüm detaylara bu sayfa üzerinden ulaşabilirsiniz.</p>
+    <div class="butonlar"><a class="btn" href="#deneyim">Deneyimlerime bak</a><a class="btn ikinci" href="iletisim.html">İletişim</a></div>
+  </div>
+  <div class="portre"><div class="daire">Eİ<img src="assets/foto.jpg" alt="Elanur İmirgi" onerror="this.remove()"></div></div>
+</div></section>
+
+<style>
+  .portre::before, .portre::after,
+  .daire::before, .daire::after {
+    content: none !important;
+    display: none !important;
+  }
+  .portre, .daire {
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  /* Masaüstü ekranlarda fotoğrafı sağa kaydırır, mobilde ortalı bırakır */
+  @media (min-width: 960px) {
+    .portre {
+      justify-content: flex-end;
+      justify-self: end;
+      margin-left: auto;
+      transform: translateX(70px); /* Sağa kayma miktarını buradan artırıp azaltabilirsin */
+    }
+  }
+</style>
+</section>
+
+<section class="bolum" id="hakkimda"><div class="kap">
+  <h2>Kısaca ben</h2>
+  <div>
+    <p>İstanbul’da yaşayan, Ondokuz Mayıs Üniversitesi Bilgisayar Mühendisliği mezunu (3.10/4.00 GNO) bir mühendis olarak teknik bilgiyi iş ihtiyaçları, ürün süreçleri ve veriyle karar alma pratikleriyle buluşturmaya çalışıyorum. Farklı alanlardaki staj ve gönüllülük süreçlerimle çeşitli perspektifler kazanma şansım oldu: AlpineGateAI Technologies’de iş analizi ve pazarlama, Türkiye Sigorta’da yapay zekâ ve ileri analitik, OptiWisdom’da veri bilimi stajları yaptım; şu anda ise Inspira7 bünyesinde gönüllü Ürün Geliştirme Uzmanı olarak <em>Menteleven</em> ürününün gelişim sürecinde yer alıyor ve WBN Kadın Yöneticiler Topluluğu’nda gönüllü olarak çalışıyorum.</p>
+    <p>Gereksinim analizi, süreç modelleme, gap analysis, paydaş yönetimi, kullanıcı hikâyeleri (User Stories), KPI takibi ve BRD/PRD/SRS dokümantasyonu konularında deneyimim var. Agile/Scrum ve Jira ile sprint planlama ve risk takibi süreçlerinde çalışma, Figma ve draw.io ile diyagram ve modelleme hazırlama tecrübesi edindim. Python (Pandas, NumPy, TensorFlow, Keras, YOLO), SQL ve PostgreSQL ile veri analizi ve RAG/LLM tabanlı çalışmalar; n8n, API entegrasyonları, FastMCP, Qdrant, Flutter ve Firebase ile de iş akışı ve otomasyon uygulamaları geliştirme deneyimim bulunuyor.</p>
+    <p>TÜBİTAK 2209-A destekli <em>"Duydun mu?"</em> bitirme projesinde kişiselleştirilmiş haber asistanı üzerine çalıştım; 253.680 satırlık sağlık verisini incelediğim çalışmamı <em>"Sağlıkta Dijital İkiz"</em> başlığıyla YBS Ansiklopedi’de tek yazarlı makale olarak yayımladım. TEKNOFEST İnsansız Kara Aracı Yarışması’nda 2024’te (225 takım arasında) Türkiye 2.si, 2025’te (201 takım arasında) Türkiye 6.sı olan takımlarda yer aldım; ayrıca 400+ katılımcılı DevFest Samsun’un organizasyon süreçlerinde görev aldım. B2 seviye İngilizceye, Huawei HCCDA-AI, KOSGEB Girişimcilik, Edutech (IIBA uyumlu İş Analistliği) ve Google AI &amp; Teknoloji Akademisi (Veri Bilimi) eğitim/sertifikalarına sahibim; analitik düşünme ve problem çözme yönümü kullanarak ekiplere katkı sunmak istiyorum.</p>
+    <p style="margin-bottom:12px"><b>İlgilendiğim alanlar</b></p>
+    <ul class="liste">
+        <li>İş Analizi</li>
+        <li>İş Geliştirme</li>
+        <li>İş Zekâsı</li>
+        <li>Proje ve Ürün Yönetimi</li>
+        <li>Scrum Master</li>
+        <li>ERP/SAP Danışmanlığı</li>
+        <li>Veri Analitiği</li>
+        <li>Veri Mühendisliği</li>
+        <li>Veritabanı Mühendisliği</li>
+        <li>Veri Bilimi</li>
+    </ul>
+</div>
+</div></section>
+
+<section class="bolum alt" id="deneyim"><div class="kap">
+  <h2>Deneyim ve gönüllülük</h2>
+  <div>
+    <article class="satir">
+      <h3>Gönüllü Ürün Geliştirme Uzmanı</h3>
+      <span class="tarih">Ekim 2026 – Devam ediyor</span>
+      <p class="yer">Inspira7, İstanbul (Uzaktan)</p>
+      <ul>
+        <li>Menteleven ürününün fikir aşamasından itibaren şekillendirilmesinde rol alıyor; ürün kapsamını, hedef kullanıcı kitlesini ve değer önerisini tanımlıyorum.</li>
+        <li>Kullanıcı ihtiyaçları, kullanım senaryoları (use case) ve değer hipotezleri üzerine araştırmalar yaparak uçtan uca ürün geliştirme sürecindeki gereksinimleri yapılandırıyorum.</li>
+        <li>Davranışsal gözlem süreçleri için kodlama sözlükleri ve veri yapılandırma yaklaşımları geliştiriyorum.</li>
+      </ul>
+    </article>
+
+    <article class="satir">
+      <h3>Yapay Zekâ ve İleri Analitik Stajyeri</h3>
+      <span class="tarih">Temmuz 2026 – Ağustos 2026</span>
+      <p class="yer">Türkiye Sigorta, İstanbul</p>
+      <ul>
+        <li>Şirket içi yapay zekâ servislerinin taşınması için modüler bir n8n orkestrasyon mimarisi (Main → Application → Sub-workflow) tasarladım.</li>
+        <li>4 dahili yapay zekâ uygulaması için alt ajanlar dahil toplam 16 ajandan oluşan model yönlendirme ve prompt işleme akışlarını kurarak sistemleri canlı öncesi geliştirme (pre-production) ortamında çalışır hale getirdim.</li>
+        <li>Chunking, embedding ve Qdrant vektör veritabanıyla RAG tabanlı bir doküman işleme hattı geliştirdim; PostgreSQL üzerinde CRUD işlemlerini yapılandırdım.</li>
+        <li>Open WebUI üzerinden uçtan uca testler yürüttüm, entegrasyon hatalarını giderdim ve ilerlemeyi haftalık/aylık toplantılarda yöneticilere raporladım.</li>
+      </ul>
+    </article>
+
+    <article class="satir">
+      <h3>Gönüllü Asistan</h3>
+      <span class="tarih">Devam ediyor</span>
+      <p class="yer">WBN Kadın Yöneticiler Topluluğu, İstanbul</p>
+      <ul>
+        <li>C-level kadın yöneticilerden oluşan ve sektördeki kadınlara iş fırsatları, burs ile mesleki gelişim alanlarında destek sunan toplulukta toplantı notlarını, takvim davetlerini ve etkinlik iletişimini yürütüyorum.</li>
+      </ul>
+    </article>
+
+    <article class="satir">
+      <h3>İş Analizi ve Pazarlama Stajyeri</h3>
+      <span class="tarih">Nisan 2024 – Ağustos 2024</span>
+      <p class="yer">AlpineGateAI Technologies Inc., San Francisco (Uzaktan)</p>
+      <ul>
+        <li>Teknik ekip ile iş birimi arasında köprü görevi görerek 2 ekip nezdinde gereksinim toplama sürecini yönettim ve iş ihtiyaçlarını PRD’lere aktardım.</li>
+        <li>15–20 rakip şirketi kapsayan, iki haftada bir hazırladığım 8’den fazla rekabet analizi raporuyla ürün stratejisine katkı sağladım.</li>
+      </ul>
+    </article>
+
+    <article class="satir">
+      <h3>Yönetici / Organizatör</h3>
+      <span class="tarih">Ekim 2023 – Ekim 2024</span>
+      <p class="yer">GDG Samsun (Google Developer Groups), Samsun</p>
+      <ul>
+        <li>400’den fazla katılımcının yer aldığı DevFest Samsun etkinliğinin operasyonunu uçtan uca  ekip arkadaşlarımla beraber yönettim; etkinliğin dikkat çekmesi nedeniyle Google tarafından kendi resmi global Instagram hesabında paylaşıldı.</li>
+      </ul>
+    </article>
+
+    <article class="satir">
+      <h3>Veri Bilimi Stajyeri</h3>
+      <span class="tarih">Haziran 2023 – Ekim 2023</span>
+      <p class="yer">OptiWisdom Yapay Zeka Çözümleri, İstanbul</p>
+      <ul>
+        <li>253.680 satırlık sağlık göstergeleri veri seti üzerinde Python (Pandas, NumPy) ile veri analizi ve istatistiksel incelemeler yaptım; bulgularımı YBS Ansiklopedi’de tek yazarlı makale olarak yayımladım.</li>
+        <li>Uyku ve yaşam tarzı veri setini analiz ettim ve farklı ekiplerle birlikte proje gereksinimlerinin netleştirilmesine katkı sağladım.</li>
+      </ul>
+    </article>
+  </div>
+</div></section>
+
+<section class="bolum" id="projeler"><div class="kap">
+  <h2>Projeler ve yarışmalar</h2>
+  <div>
+    <article class="satir">
+      <h3>“Duydun mu?” – Yapay Zekâ Tabanlı Kişiselleştirilmiş Haber Asistanı</h3>
+      <span class="tarih">Bitirme Projesi · TÜBİTAK 2209-A Destekli · 2 Kişilik Ekip · <a href="https://github.com/elanurimirgi/Duydun-mu-" target="_blank" rel="noopener noreferrer">GitHub</a></span>
+      <ul>
+        <li>Bilgi kirliliği ve haber yoğunluğu problemine çözüm olarak geliştirilen Telegram tabanlı asistanın gereksinim analizini ve sistem mimarisini ekip arkadaşımla birlikte kurguladık.</li>
+        <li>n8n, geliştirdiğimiz Python FastMCP sunucusu ve DeepSeek-V3 entegrasyonuyla haberleri kullanıcı tercihlerine göre kategorize edip özetleyen bir AI Agent oluşturduk. Tercih ağırlıkları ve haber geçmişi için SQLite veri modelini yapılandırdık.</li>
+        <li>Sistem güvenilirliğini artırmak için içerik temizleme (sanitization) modülünün geliştirilmesinde ve ardışık API çağrılarındaki performans darboğazlarının giderilmesinde beraber rol aldık.</li>
+      </ul>
+    </article>
+
+    <article class="satir">
+      <h3>TEKNOFEST İnsansız Kara Aracı Yarışması</h3>
+      <span class="tarih">Türkiye 2.’liği (2024) · Türkiye 6.’lığı (2025) · Görüntü İşleme ve Algı Sistemleri</span>
+      <ul>
+        <li>Otonom aracın görüntü işleme kısmıyla ilgilendim. 2024 yılında kurduğum YOLO tabanlı nesne tespit modeliyle Tarımsal İnsansız Kara Aracı kategorisinde 225 takım arasında Türkiye 2.’si olduk.</li>
+        <li>2025 yılında yeni açılan İnsansız Kara Aracı kategorisinde ekip arkadaşlarımla beraber geliştirdiğim OCR tabanlı algılama sistemiyle 201 takım arasında Türkiye 6.’lığı elde ettik.</li>
+      </ul>
+    </article>
+
+    <article class="satir">
+      <h3>CampusX: Akıllı Kampüs Sistemi</h3>
+      <span class="tarih">Sınıf Birinciliği · Yazılım Gereksinimleri Spesifikasyonu (SRS) · <a href="https://github.com/elanurimirgi/SRS_DOCUMENT" target="_blank" rel="noopener noreferrer">GitHub (SRS Dokümanı)</a></span>
+      <ul>
+        <li>Yemekhane ve kütüphane yoğunluk takibi, kampüs içi servis konum izleme, etkinlik yönetimi ve kişiselleştirilmiş bildirim modüllerini içeren mobil uygulama ile yönetim paneli için sistem mimarisini, kullanıcı rollerini ve IEEE standardına uygun, ölçülebilir fonksiyonel gereksinimleri tanımladım.</li>
+        <li>Eş zamanlı kullanıcı kapasitesi, yanıt süresi ve veri güncelleme gecikmesi gibi performans metriklerini sayısal hedefler ve teknik gerekçelerle belirledim. Kimlik doğrulama, yetkilendirme ve veri gizliliği gereksinimlerini önledikleri güvenlik riskleriyle eşleştirerek sistem kısıtları ve bağımlılıklarıyla birlikte dokümante ettim.</li>
+        <li>Kampüs içi yoğunluk tahmini ve kaynak optimizasyonuna yönelik veri analitiği senaryolarını (kullanılacak veri setleri, analiz yöntemi ve sistem çıktılarıyla) kurguladım. Temel ekranlar, veri akışları ve uçtan uca kullanıcı ekran akışlarını (user flow) içeren arayüz gereksinimlerini oluşturdum.</li>
+      </ul>
+    </article>
+
+    <article class="satir">
+      <h3>Endüstriyel Tedarik Mobil Uygulaması</h3>
+      <span class="tarih">3 Kişilik Ders Projesi · Flutter &amp; Firebase · <a href="https://github.com/elanurimirgi/IndustrialApp" target="_blank" rel="noopener noreferrer">GitHub</a></span>
+      <ul>
+        <li>Endüstri sektöründeki tedarikçiler ile alıcıları buluşturan mobil uygulamanın gereksinim analizini ve ürün akışlarını 3 kişilik ekibimizle birlikte tasarlayarak Flutter ve Firebase ile geliştirdik.</li>
+        <li>Kullanıcı doğrulama (kayıt/giriş) ve isteğe bağlı profil yönetimi altyapısını kurduk. Tedariklerin açıklama, ilgili sektör etiketi ve dosya ekleriyle paylaşılması, güncellenmesi ile başvuruların ve başvuran profillerinin görüntülenmesi süreçlerini yapılandırdık.</li>
+        <li>Kullanıcıların ihtiyaç duydukları ilanlara hızla ulaşabilmesi için kelime bazlı arama özelliğini ve paylaşılan tedariklere başvuru geldiğinde tetiklenen bildirim mekanizmasını uygulamaya entegre ettik.</li>
+      </ul>
+    </article>
+  </div>
+</div></section>
+
+<section class="bolum alt" id="yetkinlikler"><div class="kap">
+  <h2>Yetkinlikler</h2>
+  <dl class="gruplar">
+    <div><dt>İş analizi</dt><dd>Gereksinim analizi (requirements elicitation), iş süreci modelleme, boşluk analizi (gap analysis), paydaş yönetimi, BRD / PRD / SRS dokümantasyonu, kullanıcı hikâyeleri (user stories), KPI takibi</dd></div>
+    <div><dt>Proje yönetimi</dt><dd>Agile / Scrum, sprint planlama, risk yönetimi, zaman ve görev takibi, ilerleme raporlama, Jira</dd></div>
+    <div><dt>Ürün yönetimi</dt><dd>Pazar ve rekabet analizi, ürün gereksinimleri (PRD), kullanım senaryoları (use cases), kapsam ve değer önerisi belirleme, prototipleme (Figma), diyagram ve akış modelleme (draw.io)</dd></div>
+    <div><dt>Veri analitiği ve iş zekâsı</dt><dd>SQL, PostgreSQL, SQLite, Python (Pandas, NumPy), istatistiksel veri analizi, veri görselleştirme</dd></div>
+    <div><dt>Yapay zekâ ve veri bilimi</dt><dd>RAG mimarisi, LLM entegrasyonu, vektör veritabanları (Qdrant), bilgisayarlı görü (YOLO, OCR), TensorFlow, Keras</dd></div>
+    <div><dt>Otomasyon ve geliştirme araçları</dt><dd>n8n (iş akışı orkestrasyonu), API entegrasyonu, FastMCP, Flutter, Firebase</dd></div>
+    <div><dt>Diller</dt><dd>Türkçe (Ana dil), İngilizce (B2)</dd></div>
+  </dl>
+</div></section>
+
+<section class="bolum" id="egitim"><div class="kap">
+  <h2>Eğitim, sertifikalar ve yayın</h2>
+  <div>
+    <article class="satir">
+      <h3>Bilgisayar Mühendisliği (Lisans)</h3>
+      <span class="tarih">Ekim 2022 – Ekim 2026</span>
+      <p class="yer">Ondokuz Mayıs Üniversitesi, Samsun</p>
+      <ul>
+        <li>Genel not ortalaması: 3.10 / 4.00</li>
+        <li>Bitirme projesi TÜBİTAK 2209-A kapsamında desteklenmiştir.</li>
+      </ul>
+    </article>
+
+    <article class="satir">
+      <h3>Sertifikalar</h3>
+      <ul>
+        <li>İş Analistliği Eğitimi (IIBA Uyumlu) – Edutech</li>
+        <li>Veri Bilimi – Google Yapay Zekâ ve Teknoloji Akademisi</li>
+        <li>Veri Bilimi – BTK Akademi</li>
+        <li>Huawei HCCDA-AI</li>
+        <li>Girişimcilik – KOSGEB</li>
+      </ul>
+    </article>
+
+    <article class="satir">
+      <h3>Yayın</h3>
+      <p>“Sağlıkta Dijital İkiz”, <em>YBS Ansiklopedi</em>, 2024 · Tek yazarlı makale · <a href="https://ybsansiklopedi.com/wp-content/uploads/2023/10/elanur_imirgi_saglikta_dijital_ikiz.pdf" target="_blank" rel="noopener noreferrer">Makaleyi İncele</a></p>
+    </article>
+  </div>
+</div></section>
+
+</main>
+
+<footer><div class="kap"><span>© <span id="yil">2026</span> Elanur İmirgi</span><span><a href="iletisim.html">İletişim</a> · <a href="https://linkedin.com/in/elanur-imirgi" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/elanurimirgi" target="_blank" rel="noopener">GitHub</a></span></div></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

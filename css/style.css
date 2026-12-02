@@ -1,0 +1,90 @@
+/* Elanur İmirgi kişisel web sitesi - stil dosyası */
+:root{
+  --krem:#faf5ec; --ekru:#f1e7d6; --sut:#d9c3a5; --kahve:#7b5a43; --acik-kahve:#3e2a1f;
+  --soluk:#7a665a; --cizgi:#e4d6c0; --kart:#fffdf8;
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--krem);color:var(--acik-kahve);font:16px/1.7 var(--sans)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0}
+h1{font-size:clamp(3rem,8vw,5.4rem);letter-spacing:.005em}
+h2{font-size:clamp(1.8rem,3.4vw,2.4rem)}
+h3{font-size:1.3rem}
+p{margin:0 0 1em}
+a{color:var(--kahve);text-underline-offset:3px}
+a:hover{color:var(--acik-kahve)}
+:focus-visible{outline:2px solid var(--kahve);outline-offset:3px;border-radius:4px}
+.kap{max-width:1040px;margin:0 auto;padding:0 24px}
+
+/* Üst menü */
+.ust{position:sticky;top:0;z-index:10;background:rgba(250,245,236,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--cizgi)}
+.ust .kap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.logo{font:600 1.5rem var(--serif);color:var(--acik-kahve);text-decoration:none}
+.menu{display:flex;gap:4px;flex-wrap:wrap}
+.menu a{color:var(--soluk);text-decoration:none;padding:6px 14px;border-radius:99px;font-size:.92rem}
+.menu a:hover,.menu a[aria-current="page"]{background:var(--ekru);color:var(--acik-kahve)}
+
+/* Giriş */
+.giris{padding:72px 0 56px}
+.giris .kap{display:grid;grid-template-columns:1.5fr 1fr;gap:56px;align-items:center}
+.unvan{font:italic 500 1.5rem var(--serif);color:var(--kahve);margin:10px 0 24px}
+.lead{font-size:1.1rem;color:var(--soluk);max-width:56ch}
+.butonlar{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:12px 26px;border-radius:99px;background:var(--acik-kahve);color:var(--krem);border:1px solid var(--acik-kahve);text-decoration:none;font:500 .95rem var(--sans);cursor:pointer}
+.btn:hover{background:var(--kahve);border-color:var(--kahve);color:var(--krem)}
+.btn.ikinci{background:transparent;color:var(--acik-kahve)}
+.btn.ikinci:hover{background:var(--ekru);color:var(--acik-kahve);border-color:var(--sut)}
+.btn:disabled{opacity:.6;cursor:wait}
+.portre{position:relative;width:100%;max-width:340px;aspect-ratio:1;justify-self:center}
+.portre::before{content:"";position:absolute;inset:-14px -14px 14px 14px;border:1px solid var(--sut);border-radius:50%}
+.portre .daire{position:relative;width:100%;height:100%;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 30% 25%,var(--ekru),var(--sut));display:grid;place-items:center;font:600 clamp(4rem,12vw,6.5rem) var(--serif);color:var(--kahve)}
+.portre img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* Bölümler */
+.bolum{padding:56px 0;border-top:1px solid var(--cizgi)}
+.bolum .kap{display:grid;grid-template-columns:230px 1fr;gap:48px}
+.bolum.alt{background:var(--ekru)}
+.satir{padding:0 0 28px;margin:0 0 28px;border-bottom:1px solid var(--cizgi)}
+.satir:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+.alt .satir{border-color:var(--sut)}
+.tarih{display:block;font-size:.85rem;color:var(--kahve);font-weight:500;margin:2px 0 8px}
+.yer{color:var(--soluk);font-size:.95rem;margin-bottom:10px}
+.satir ul{margin:0;padding-left:1.1em;color:var(--soluk)}
+.satir li{margin-bottom:6px}
+.satir p{color:var(--soluk)}
+.gruplar{display:grid;gap:18px;margin:0}
+.gruplar dt{font-weight:600;color:var(--acik-kahve)}
+.gruplar dd{margin:2px 0 0;color:var(--soluk)}
+.liste{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.liste li{padding:5px 16px;border:1px solid var(--sut);border-radius:99px;font-size:.9rem;color:var(--acik-kahve);background:var(--kart)}
+
+/* İletişim sayfası */
+.sayfa{padding:64px 0 72px}
+.sayfa .kap{display:grid;grid-template-columns:1fr 1.25fr;gap:56px}
+.bilgi a{display:block;padding:14px 0;border-bottom:1px solid var(--cizgi);color:var(--acik-kahve);text-decoration:none;word-break:break-word}
+.bilgi a:hover{color:var(--kahve)}
+.bilgi small{display:block;color:var(--soluk);font-size:.8rem}
+.not{border-left:3px solid var(--sut);padding-left:16px;color:var(--soluk);font-size:.95rem;margin-top:28px}
+form{background:var(--kart);border:1px solid var(--cizgi);border-radius:20px;padding:28px;display:grid;gap:16px}
+.cift{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:grid;gap:6px;font-size:.88rem;font-weight:500}
+input,textarea{font:inherit;color:var(--acik-kahve);background:var(--krem);border:1px solid var(--cizgi);border-radius:12px;padding:11px 14px;width:100%}
+input[type=file]{padding:9px 12px;font-size:.9rem}
+textarea{min-height:150px;resize:vertical}
+.durum{font-size:.95rem;min-height:1.4em}
+.durum.ok{color:#4f6b3a;font-weight:500}
+.durum.hata{color:#9a3b2b}
+.gizli{display:none}
+
+footer{border-top:1px solid var(--cizgi);padding:32px 0 40px;color:var(--soluk);font-size:.88rem}
+footer .kap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media(max-width:780px){
+  .giris{padding-top:40px}
+  .giris .kap,.bolum .kap,.sayfa .kap,.cift{grid-template-columns:1fr}
+  .bolum .kap{gap:20px}
+  .portre{max-width:220px;order:-1}
+}
