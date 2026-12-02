@@ -1,6 +1,6 @@
 # Elanur İmirgi - Kişisel Web Sitesi
 
-HTML, CSS ve JavaScript ile yazılmış, derleme gerektirmeyen statik bir web sitesidir.
+Kişisel, kariyer amaçlı oluşturulmuş bir web sitesidir.
 
 ## Klasör yapısı
 
